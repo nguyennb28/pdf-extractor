@@ -1,0 +1,132 @@
+{
+    "file_name": "1_C26THP_00000641.pdf",
+    "document_content": [
+        {
+            "page_number": 1,
+            "tables": [
+                [
+                    {
+                        "STT (No.)": "1",
+                        "Tên hàng hóa, dịch vụ (Description)": "2",
+                        "Đơn vị tính (Unit)": "3",
+                        "Số lượng (Quantity)": "4",
+                        "Đơn giá (Price)": "5",
+                        "Thành tiền (Amount)": "6 = 4 x 5"
+                    },
+                    {
+                        "STT (No.)": "1",
+                        "Tên hàng hóa, dịch vụ (Description)": "PHÍ KHAI THÁC HÀNG LẺ (CFS)",
+                        "Đơn vị tính (Unit)": "KHỐI",
+                        "Số lượng (Quantity)": "1",
+                        "Đơn giá (Price)": "448.460",
+                        "Thành tiền (Amount)": "448.460"
+                    },
+                    {
+                        "STT (No.)": "2",
+                        "Tên hàng hóa, dịch vụ (Description)": "PHỤ PHÍ GIẢM THẢI LƯU HUỲNH (LSS)",
+                        "Đơn vị tính (Unit)": "KHỐI",
+                        "Số lượng (Quantity)": "1",
+                        "Đơn giá (Price)": "79.140",
+                        "Thành tiền (Amount)": "79.140"
+                    },
+                    {
+                        "STT (No.)": "3",
+                        "Tên hàng hóa, dịch vụ (Description)": "PHÍ CHỨNG TỪ (D/O)",
+                        "Đơn vị tính (Unit)": "BỘ",
+                        "Số lượng (Quantity)": "1",
+                        "Đơn giá (Price)": "659.500",
+                        "Thành tiền (Amount)": "659.500"
+                    },
+                    {
+                        "STT (No.)": "4",
+                        "Tên hàng hóa, dịch vụ (Description)": "PHÍ XẾP DỠ TẠI CẢNG (THC)",
+                        "Đơn vị tính (Unit)": "KHỐI",
+                        "Số lượng (Quantity)": "1",
+                        "Đơn giá (Price)": "131.900",
+                        "Thành tiền (Amount)": "131.900"
+                    },
+                    {
+                        "STT (No.)": "",
+                        "Tên hàng hóa, dịch vụ (Description)": "CẢNG XẾP HÀNG (POL): SHANGHAI - CẢNG DỠ HÀNG (POD): HAIPHONG - TÊN CHUYẾN TÀU/SỐ CHUYẾN (VESSEL/VOYAGE): MILD TUNE/2552S - SỐ VẬN ĐƠN (BILL): SHJKT25271230B#JJCSHHPY508293",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Price)": "",
+                        "Thành tiền (Amount)": ""
+                    },
+                    {
+                        "STT (No.)": "",
+                        "Tên hàng hóa, dịch vụ (Description)": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Price)": "",
+                        "Thành tiền (Amount)": ""
+                    },
+                    {
+                        "STT (No.)": "",
+                        "Tên hàng hóa, dịch vụ (Description)": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Price)": "",
+                        "Thành tiền (Amount)": ""
+                    },
+                    {
+                        "STT (No.)": "",
+                        "Tên hàng hóa, dịch vụ (Description)": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Price)": "",
+                        "Thành tiền (Amount)": ""
+                    },
+                    {
+                        "STT (No.)": "",
+                        "Tên hàng hóa, dịch vụ (Description)": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Price)": "",
+                        "Thành tiền (Amount)": ""
+                    },
+                    {
+                        "STT (No.)": "",
+                        "Tên hàng hóa, dịch vụ (Description)": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Price)": "",
+                        "Thành tiền (Amount)": ""
+                    },
+                    {
+                        "STT (No.)": "Cộng tiền hàng (Total amount): 1.319.000",
+                        "Tên hàng hóa, dịch vụ (Description)": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Price)": "",
+                        "Thành tiền (Amount)": ""
+                    },
+                    {
+                        "STT (No.)": "Thuế suất GTGT (VAT rate): 8% Tiền thuế GTGT (VAT amount): 105.520",
+                        "Tên hàng hóa, dịch vụ (Description)": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Price)": "",
+                        "Thành tiền (Amount)": ""
+                    },
+                    {
+                        "STT (No.)": "Tổng cộng tiền thanh toán (Total payment): 1.424.520",
+                        "Tên hàng hóa, dịch vụ (Description)": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Price)": "",
+                        "Thành tiền (Amount)": ""
+                    },
+                    {
+                        "STT (No.)": "Số tiền viết bằng chữ (Words): Một triệu bốn trăm hai mươi tư nghìn năm trăm hai mươi đồng",
+                        "Tên hàng hóa, dịch vụ (Description)": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Price)": "",
+                        "Thành tiền (Amount)": ""
+                    }
+                ]
+            ]
+        }
+    ]
+}

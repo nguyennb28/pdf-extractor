@@ -1,0 +1,142 @@
+{
+    "file_name": "HD_TTP_12.pdf",
+    "document_content": [
+        {
+            "page_number": 1,
+            "tables": [
+                [
+                    {
+                        "STT (No)": "1",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "PHÍ LÀM HÀNG (HANDLING FEE)",
+                        "Column_3": "",
+                        "Đơn vị tính (Unit)": "Lô",
+                        "Số lượng (Quantity)": "4,000",
+                        "Đơn giá (Unit price)": "131.885,00",
+                        "Column_7": "",
+                        "Thành tiền (Amount)": "527.540",
+                        "Thuế suất GTGT (VAT rate)": "8%",
+                        "Column_10": "",
+                        "Tiền thuế GTGT (VAT Amount)": "42.203"
+                    },
+                    {
+                        "STT (No)": "",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "",
+                        "Column_3": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Unit price)": "",
+                        "Column_7": "",
+                        "Thành tiền (Amount)": "",
+                        "Thuế suất GTGT (VAT rate)": "",
+                        "Column_10": "",
+                        "Tiền thuế GTGT (VAT Amount)": ""
+                    },
+                    {
+                        "STT (No)": "",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "",
+                        "Column_3": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Unit price)": "",
+                        "Column_7": "",
+                        "Thành tiền (Amount)": "",
+                        "Thuế suất GTGT (VAT rate)": "",
+                        "Column_10": "",
+                        "Tiền thuế GTGT (VAT Amount)": ""
+                    },
+                    {
+                        "STT (No)": "",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "",
+                        "Column_3": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Unit price)": "",
+                        "Column_7": "",
+                        "Thành tiền (Amount)": "",
+                        "Thuế suất GTGT (VAT rate)": "",
+                        "Column_10": "",
+                        "Tiền thuế GTGT (VAT Amount)": ""
+                    },
+                    {
+                        "STT (No)": "Tổng hợp (In summary)",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "",
+                        "Column_3": "Thành tiền trước thuế GTGT (Total before VAT)",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Unit price)": "",
+                        "Column_7": "Tiền thuế GTGT (VAT amount)",
+                        "Thành tiền (Amount)": "",
+                        "Thuế suất GTGT (VAT rate)": "",
+                        "Column_10": "Cộng tiền thanh toán (Total amount)",
+                        "Tiền thuế GTGT (VAT Amount)": ""
+                    },
+                    {
+                        "STT (No)": "Thuế suất 0%(VAT rate 0%):",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "",
+                        "Column_3": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Unit price)": "",
+                        "Column_7": "",
+                        "Thành tiền (Amount)": "",
+                        "Thuế suất GTGT (VAT rate)": "",
+                        "Column_10": "",
+                        "Tiền thuế GTGT (VAT Amount)": ""
+                    },
+                    {
+                        "STT (No)": "Thuế suất 8%(VAT rate 8%):",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "",
+                        "Column_3": "527.540",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Unit price)": "",
+                        "Column_7": "42.203",
+                        "Thành tiền (Amount)": "",
+                        "Thuế suất GTGT (VAT rate)": "",
+                        "Column_10": "569.743",
+                        "Tiền thuế GTGT (VAT Amount)": ""
+                    },
+                    {
+                        "STT (No)": "Thuế suất 10%(VAT rate 10%):",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "",
+                        "Column_3": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Unit price)": "",
+                        "Column_7": "",
+                        "Thành tiền (Amount)": "",
+                        "Thuế suất GTGT (VAT rate)": "",
+                        "Column_10": "",
+                        "Tiền thuế GTGT (VAT Amount)": ""
+                    },
+                    {
+                        "STT (No)": "Tổng cộng(Total):",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "",
+                        "Column_3": "527.540",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Unit price)": "",
+                        "Column_7": "42.203",
+                        "Thành tiền (Amount)": "",
+                        "Thuế suất GTGT (VAT rate)": "",
+                        "Column_10": "569.743",
+                        "Tiền thuế GTGT (VAT Amount)": ""
+                    },
+                    {
+                        "STT (No)": "Số tiền viết bằng chữ(Total amount in words):Năm trăm sáu mươi chín nghìn bảy trăm bốn mươi ba đồng.",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "",
+                        "Column_3": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Unit price)": "",
+                        "Column_7": "",
+                        "Thành tiền (Amount)": "",
+                        "Thuế suất GTGT (VAT rate)": "",
+                        "Column_10": "",
+                        "Tiền thuế GTGT (VAT Amount)": ""
+                    }
+                ]
+            ]
+        }
+    ]
+}
