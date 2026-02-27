@@ -1,0 +1,79 @@
+{
+    "file_name": "1_007_K26TAE_587_10057.pdf",
+    "document_content": [
+        {
+            "page_number": 1,
+            "tables": [
+                [
+                    {
+                        "Column_1": "",
+                        "CÔNG TY TNHH WAN HAI VIỆT NAM WAN HAI (VIETNAM) LTD Mã số thuế (Tax Code) : 0311876512 Địa chỉ (Address) : Tầng Mezz và Tầng 9, MB Sunny tower, số 259 Trần Hưng Đạo, Phường Cầu Ông Lãnh, TP Hồ Chí Minh Điện thoại (Tel) : 028. 3920 3000 Fax: 028.3920 3070 Số tài khoản (Account No.) : HÓA ĐƠN GIÁ TRỊ GIA TĂNG Ký hiệu (Serial) : 1K26TAE (VAT INVOICE) Số (Number) : 587 Ngày (Date) 05 tháng (month) 01 năm (year) 2026 Họ tên người mua hàng (Customer's Name) : Tên đơn vị (Company's Name) : CÔNG TY TNHH GIAO NHẬN T.T.P Mã số thuế (Tax Code) : 0201040877 Địa chỉ (Address) : SỐ 3 ĐƯỜNG LÊ THÁNH TÔNG, PHƯỜNG NGÔ QUYỀN, THÀNH PHỐ HẢI PHÒNG, VIỆT NAM Hình thức thanh toán (Payment method) : Tiền mặt / Chuyển khoản Tên chuyến tàu/số chuyến (Vessel/voyage) : WAN HAI 101 / S348 Cảng xếp hàng (Port of loading) : KAOHSIUNG, TAIWAN Cảng dỡ hàng (Port of discharge): HAIPHONG, VIETNAM Nơi giao hàng(Place of Delivery) : HAIPHONG, Ngày tàu đến/đi (Date of arrival/depart):2026-01-03 VIETNAM Số Lượng - Đơn Tiền Trước STT Tên Hàng Hóa, Dịch Vụ Đơn Giá Tiền Thuế Thành Tiền Vị Tính Thuế(VNĐ) No. Description Quantity - Unit Unit Price Exclude VAT % VAT Amount Total Amount 1 2 3 4 5 = 3 x 4 6 7 8 THU HỘ PHÍ LÀM HÀNG TẠI CẢNG ( THC ) 20\" 1 1 3.400.000 3.400.000 KHAC 178.947 3.578.947 S34811 001FX54714 CONT 03/01/2026 S/N: THU HỘ PHÍ VỆ SINH CONTS ( CLCO ). 20\" 2 1 250.000 250.000 KHAC 13.158 263.158 S34811 001FX54714 CONT 03/01/2026 S/N: THU HỘ PHÍ CHỨNG TỪ ( DOC FEE) 3 1 BỘ 1.100.000 1.100.000 KHAC 57.895 1.157.895 S34811 001FX54714 03/01/2026 S/N: THU HỘ CHỦ TÀU PHÍ BẢO TRÌ THIẾT BỊ ( 20\" 4 EMCI ) 1 300.000 300.000 KHAC 15.789 315.789 CONT S34811 001FX54714 03/01/2026 S/N: THU HỘ - MẤT CÂN BẰNG CONT (EIC). 20\" 5 1 2.500.000 2.500.000 KHAC 131.579 2.631.579 S34811 001FX54714 CONT 03/01/2026 S/N: Tổng Cộng VND(Grand Total VND) : 7.550.000 397.368 7.947.368 Số Tiền Viết Bằng Chữ(Total amount in words) : Bảy triệu chín trăm bốn mươi bảy ngàn ba trăm sáu mươi tám đồng": ""
+                    }
+                ],
+                [
+                    {
+                        "STT": "No.",
+                        "Tên Hàng Hóa, Dịch Vụ": "Description",
+                        "Số Lượng - Đơn Vị Tính": "Quantity - Unit",
+                        "Đơn Giá": "Unit Price",
+                        "Tiền Trước Thuế(VNĐ)": "Exclude VAT",
+                        "Tiền Thuế": "%",
+                        "Column_7": "VAT Amount",
+                        "Thành Tiền": "Total Amount"
+                    },
+                    {
+                        "STT": "1",
+                        "Tên Hàng Hóa, Dịch Vụ": "2",
+                        "Số Lượng - Đơn Vị Tính": "3",
+                        "Đơn Giá": "4",
+                        "Tiền Trước Thuế(VNĐ)": "5 = 3 x 4",
+                        "Tiền Thuế": "6",
+                        "Column_7": "7",
+                        "Thành Tiền": "8"
+                    },
+                    {
+                        "STT": "1 2 3 4 5",
+                        "Tên Hàng Hóa, Dịch Vụ": "THU HỘ PHÍ LÀM HÀNG TẠI CẢNG ( THC ) S34811 001FX54714 03/01/2026 S/N: THU HỘ PHÍ VỆ SINH CONTS ( CLCO ). S34811 001FX54714 03/01/2026 S/N: THU HỘ PHÍ CHỨNG TỪ ( DOC FEE) S34811 001FX54714 03/01/2026 S/N: THU HỘ CHỦ TÀU PHÍ BẢO TRÌ THIẾT BỊ ( EMCI ) S34811 001FX54714 03/01/2026 S/N: THU HỘ - MẤT CÂN BẰNG CONT (EIC). S34811 001FX54714 03/01/2026 S/N:",
+                        "Số Lượng - Đơn Vị Tính": "20\" 1 CONT 20\" 1 CONT 1 BỘ 20\" 1 CONT 20\" 1 CONT",
+                        "Đơn Giá": "3.400.000 250.000 1.100.000 300.000 2.500.000",
+                        "Tiền Trước Thuế(VNĐ)": "3.400.000 250.000 1.100.000 300.000 2.500.000",
+                        "Tiền Thuế": "KHAC KHAC KHAC KHAC KHAC",
+                        "Column_7": "178.947 13.158 57.895 15.789 131.579",
+                        "Thành Tiền": "3.578.947 263.158 1.157.895 315.789 2.631.579"
+                    },
+                    {
+                        "STT": "Tổng Cộng VND(Grand Total VND) :",
+                        "Tên Hàng Hóa, Dịch Vụ": "",
+                        "Số Lượng - Đơn Vị Tính": "",
+                        "Đơn Giá": "",
+                        "Tiền Trước Thuế(VNĐ)": "7.550.000",
+                        "Tiền Thuế": "",
+                        "Column_7": "397.368",
+                        "Thành Tiền": "7.947.368"
+                    },
+                    {
+                        "STT": "Số Tiền Viết Bằng Chữ(Total amount in words) : Bảy triệu chín trăm bốn mươi bảy ngàn ba trăm sáu mươi tám đồng",
+                        "Tên Hàng Hóa, Dịch Vụ": "",
+                        "Số Lượng - Đơn Vị Tính": "",
+                        "Đơn Giá": "",
+                        "Tiền Trước Thuế(VNĐ)": "",
+                        "Tiền Thuế": "",
+                        "Column_7": "",
+                        "Thành Tiền": ""
+                    }
+                ]
+            ]
+        },
+        {
+            "page_number": 2,
+            "tables": [
+                [
+                    {
+                        "Column_1": "Người mua hàng (Buyer) Người xuất hóa đơn Người bán hàng (Seller) (Ký, ghi rõ họ tên) HÒANG HUYỀN TRANG (Được ký điện tử bởi) (Sign, full name) (Sign, full name) Ký bởi: CÔNG TY TNHH WAN HAI VIỆT NAM Ký ngày: 05/01/2026 10:35:21 Trang: 1/ 1 Tra cứu hóa đơn điện tử tại website: https://wanhaivn-tt78.vnpt-invoice.com.vn/ Mã số tra cứu: 26G260115 Giải pháp hóa đơn điện tử được cung cấp bởi Tổng Công ty Dịch vụ Viễn thông (VNPT-Vinaphone) - MST: 0106869738 - Tel: 18001260",
+                        "Column_2": "Người mua hàng (Buyer) Người xuất hóa đơn Người bán hàng (Seller) (Ký, ghi rõ họ tên) HÒANG HUYỀN TRANG (Được ký điện tử bởi) (Sign, full name) (Sign, full name) Ký bởi: CÔNG TY TNHH WAN HAI VIỆT NAM Ký ngày: 05/01/2026 10:35:21 Trang: 1/ 1 Tra cứu hóa đơn điện tử tại website: https://wanhaivn-tt78.vnpt-invoice.com.vn/ Mã số tra cứu: 26G260115 Giải pháp hóa đơn điện tử được cung cấp bởi Tổng Công ty Dịch vụ Viễn thông (VNPT-Vinaphone) - MST: 0106869738 - Tel: 18001260"
+                    }
+                ]
+            ]
+        }
+    ]
+}

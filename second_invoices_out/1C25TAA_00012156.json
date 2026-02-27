@@ -1,0 +1,66 @@
+{
+    "file_name": "1C25TAA_00012156.pdf",
+    "document_content": [
+        {
+            "page_number": 1,
+            "tables": [
+                [
+                    {
+                        "STT (No)": "1",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "2",
+                        "Biển kiểm soát": "",
+                        "Đơn vị tính (Unit)": "3",
+                        "Số lượng (Quantity)": "4",
+                        "Đơn giá (Unit price)": "5",
+                        "Thành tiền (Amount)": "6"
+                    },
+                    {
+                        "STT (No)": "1",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "Nâng/Hạ vỏ 20 MRKU8260517",
+                        "Biển kiểm soát": "",
+                        "Đơn vị tính (Unit)": "Cont",
+                        "Số lượng (Quantity)": "1,00",
+                        "Đơn giá (Unit price)": "925.925,93",
+                        "Thành tiền (Amount)": "925.926"
+                    },
+                    {
+                        "STT (No)": "Cộng tiền hàng(Total amount excl. VAT): 925.926",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "",
+                        "Biển kiểm soát": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Unit price)": "",
+                        "Thành tiền (Amount)": ""
+                    },
+                    {
+                        "STT (No)": "Thuế suất GTGT(VAT rate): 8% Tiền thuế GTGT(VAT amount): 74.074",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "",
+                        "Biển kiểm soát": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Unit price)": "",
+                        "Thành tiền (Amount)": ""
+                    },
+                    {
+                        "STT (No)": "Tổng tiền thanh toán(Total amount): 1.000.000",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "",
+                        "Biển kiểm soát": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Unit price)": "",
+                        "Thành tiền (Amount)": ""
+                    },
+                    {
+                        "STT (No)": "Số tiền viết bằng chữ(Total amount in words):Một triệu đồng chẵn.",
+                        "Tên hàng hóa, dịch vụ (Name of goods and services)": "",
+                        "Biển kiểm soát": "",
+                        "Đơn vị tính (Unit)": "",
+                        "Số lượng (Quantity)": "",
+                        "Đơn giá (Unit price)": "",
+                        "Thành tiền (Amount)": ""
+                    }
+                ]
+            ]
+        }
+    ]
+}
